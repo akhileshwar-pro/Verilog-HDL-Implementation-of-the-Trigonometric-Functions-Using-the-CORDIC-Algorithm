@@ -1,0 +1,2 @@
+# Verilog-HDL-Implementation-of-the-Trigonometric-Functions-Using-the-CORDIC-Algorithm
+Verilog HDL implementation of trigonometric functions using the CORDIC algorithm, enabling efficient sine and cosine computation without multipliers. The design uses iterative shift-add operations, angle rotation, and pipeline stages for speed. Synthesizable, resource-efficient, and suitable for FPGA/ASIC applications in DSP and signal processing.
